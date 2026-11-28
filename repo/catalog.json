@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:31:28Z",
+  "updated_at": "2026-11-28T23:34:03Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -28,19 +28,6 @@
       "supports_proxy": false
     },
     {
-      "id": "0itocore-supervisor",
-      "name": "0itocore-supervisor (Orquestrador)",
-      "pillar": "core",
-      "version": "0.3.1",
-      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
-      "windows_x64_sha256": "c21ab01c80ec9fa129d260988fc179e8a40ab7c62e84d29d884c2df7d737aedb",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
-      "linux_x64_sha256": "97a189061d7f30ba84d9b9e5bebecbcfc23e4f388767fdce158cfa265d1b2666",
-      "default_port": 8000,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-gates-googlegateway",
       "name": "Google Gateway (Workspace OAuth2)",
       "pillar": "core",
@@ -65,6 +52,20 @@
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
       "linux_x64_sha256": "ff50e8d57ce9627b78719fd4aa16bb2bd858f835ed0c94a710571b028839bc98",
       "default_port": 8006,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-supervisor",
+      "name": "0itocore-supervisor (Orquestrador)",
+      "kind": "supervisor",
+      "pillar": "core",
+      "version": "0.10.15",
+      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
+      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
+      "windows_x64_sha256": "74223facbfdb7c9a6420c49d6c7e2c79ab3682f9702f076aa8e2ba0ea08f2358",
+      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
+      "linux_x64_sha256": "ced90fa9f6756513b61e8817496a1fd2cfb43206026422230ae6db6ae45dc527",
+      "default_port": 8000,
       "supports_proxy": true
     }
   ]
