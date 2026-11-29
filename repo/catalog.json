@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:41:28Z",
+  "updated_at": "2026-11-29T17:44:05Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -59,12 +59,12 @@
       "name": "0itocore-supervisor (Orquestrador)",
       "kind": "supervisor",
       "pillar": "core",
-      "version": "0.10.16",
+      "version": "0.10.17",
       "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
       "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
-      "windows_x64_sha256": "81fac80568cfce618e2b6e0aba9fe250b3a97998a86ff3c7252fd18aa1ce5cc8",
+      "windows_x64_sha256": "ffef0d79f1001913e4fb4ac1fe53977cd81ad85457e831891239c9106ca71b6c",
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
-      "linux_x64_sha256": "a6391a0f6260271f1ea0ab3888b432e5fa80feb026e49fa44f4be8fb459b84d2",
+      "linux_x64_sha256": "8f4ed6ed4ce22327e8243cfc8f5869d78a1dcb0643e489adb96101122c95f66a",
       "default_port": 8000,
       "supports_proxy": true
     }
