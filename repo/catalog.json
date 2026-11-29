@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:48:58Z",
+  "updated_at": "2026-11-29T23:51:08Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -28,19 +28,6 @@
       "supports_proxy": false
     },
     {
-      "id": "0itocore-gates-googlegateway",
-      "name": "Google Gateway (Workspace OAuth2)",
-      "pillar": "core",
-      "version": "0.1.1",
-      "description": "Gateway determinístico (Go) para Google Sheets, Calendar, Gmail e YouTube via OAuth2 + Nexus SSE",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway.exe",
-      "windows_x64_sha256": "b26f233218996dabc8a81e8f481317fb62af4750d4fda5e404bfd9fc9d72c46f",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway",
-      "linux_x64_sha256": "b74c8a9d52d98000a664e8d676884bf45b3eabdabde014baf96588bf002d6846",
-      "default_port": 8082,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-supervisor",
       "name": "0itocore-supervisor (Orquestrador)",
       "kind": "supervisor",
@@ -66,6 +53,19 @@
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
       "linux_x64_sha256": "222d53d723ccdd25f790315bc3069ccbd85f607956173f5b009bab9245bf45c1",
       "default_port": 8006,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-gates-googlegateway",
+      "name": "Google Gateway (Workspace OAuth2)",
+      "pillar": "core",
+      "version": "0.2.0",
+      "description": "Gateway determinístico (Go) para Google Sheets, Calendar, Gmail e YouTube via OAuth2 + Nexus SSE",
+      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway.exe",
+      "windows_x64_sha256": "670e8c11ce3dec1848b50d68aeabe54cc33d76c41e04d4727999fe9e95559106",
+      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway",
+      "linux_x64_sha256": "43b5ca1cb2a558654b26488b2d9fe474be3736cf754ec38367c9dfc956b7cd2c",
+      "default_port": 8082,
       "supports_proxy": true
     }
   ]
