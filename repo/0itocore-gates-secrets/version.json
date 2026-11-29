@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "published_at": "2026-11-28T23:30:44Z",
+  "version": "0.2.0",
+  "published_at": "2026-11-29T23:48:12Z",
   "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets.exe",
-  "windows_x64_sha256": "3e8c7e6cc5033cf62bdfb17f3428b4285b7a8dc01d1414a77d311231f7c79aa6",
+  "windows_x64_sha256": "e8df0c7386987321901bf20d9e6d8c45e0c5d4d4d1a56f5940c2fa1fc8f890c1",
   "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
-  "linux_x64_sha256": "ff50e8d57ce9627b78719fd4aa16bb2bd858f835ed0c94a710571b028839bc98",
+  "linux_x64_sha256": "222d53d723ccdd25f790315bc3069ccbd85f607956173f5b009bab9245bf45c1",
   "linux_arm64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets-arm64",
-  "linux_arm64_sha256": "f1082379938cf941bf764866f814377b79ca6e0393ed086010edcfc3010a3414",
-  "release_notes": "Publicacao automatizada 0itocore-gates-secrets v0.1.0"
+  "linux_arm64_sha256": "928dacbbf97753dabb9b3ffd70f2873a7e4d3eb255566812296e0e0c4239ff67",
+  "release_notes": "Publicacao automatizada 0itocore-gates-secrets v0.2.0"
 }
