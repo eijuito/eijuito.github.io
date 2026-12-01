@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:56:54Z",
+  "updated_at": "2026-12-01T00:59:57Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -28,20 +28,6 @@
       "supports_proxy": false
     },
     {
-      "id": "0itocore-supervisor",
-      "name": "0itocore-supervisor (Orquestrador)",
-      "kind": "supervisor",
-      "pillar": "core",
-      "version": "0.10.24",
-      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
-      "windows_x64_sha256": "d4745a489cae7d9a4a2ad6e8fae21114fc73cb8ed61ff5a8f25d4b82851eadb6",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
-      "linux_x64_sha256": "02939160ca5c2b03c47e4ea8c544d880124171cdd1d6fc226d011ee4686f4e07",
-      "default_port": 8000,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-gates-googlegateway",
       "name": "Google Gateway (Workspace OAuth2)",
       "pillar": "core",
@@ -66,6 +52,20 @@
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
       "linux_x64_sha256": "fdb082ff4bab49caeb1f792c00a1ff9521ea923b51eafb9cbdaf3e9c2a8b9ab2",
       "default_port": 8006,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-supervisor",
+      "name": "0itocore-supervisor (Orquestrador)",
+      "kind": "supervisor",
+      "pillar": "core",
+      "version": "0.10.25",
+      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
+      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
+      "windows_x64_sha256": "9d40ec6a8dfc361d45a5c7e41352296153613559917101cacfd7173f8fbf9191",
+      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
+      "linux_x64_sha256": "e9d2deae3cfb6595672603412caa29fca939e71c163f7aaafbfe0803bbc96561",
+      "default_port": 8000,
       "supports_proxy": true
     }
   ]
