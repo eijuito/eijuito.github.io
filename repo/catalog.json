@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:11:13Z",
+  "updated_at": "2026-12-01T01:24:49Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -59,12 +59,12 @@
       "id": "0itocore-gates-googlegateway",
       "name": "Google Gateway (Workspace OAuth2)",
       "pillar": "core",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "description": "Gateway determinístico (Go) para Google Sheets, Calendar, Gmail e YouTube via OAuth2 + Nexus SSE",
       "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway.exe",
-      "windows_x64_sha256": "b4a54e5a786d9856f1bcd48458c6f179dd4b403f9b1f1e0ffd4a47e5cb96a201",
+      "windows_x64_sha256": "f8f4b0b31e7a7c455b11ce7f2781f4191817417fc038363e98d7c280b84d0c73",
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway",
-      "linux_x64_sha256": "9829cbdc5cdcc72fb5fc59fe05fbc930a0661c029c0233c5944f26e796bb634a",
+      "linux_x64_sha256": "bfe39d565fcb6b1a2203c36038d5ea08870d19426aac88d5c470d10f181ac10e",
       "default_port": 8082,
       "supports_proxy": true
     }
