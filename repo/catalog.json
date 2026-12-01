@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:05:19Z",
+  "updated_at": "2026-12-01T01:11:13Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -62,9 +62,9 @@
       "version": "0.3.1",
       "description": "Gateway determinístico (Go) para Google Sheets, Calendar, Gmail e YouTube via OAuth2 + Nexus SSE",
       "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway.exe",
-      "windows_x64_sha256": "5ac3020518d7354692cfe4573fc1e2b396d10e255bf276e3cd3ed1b56670726b",
+      "windows_x64_sha256": "b4a54e5a786d9856f1bcd48458c6f179dd4b403f9b1f1e0ffd4a47e5cb96a201",
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway",
-      "linux_x64_sha256": "df6891877e808f8ed4c327969a83ef137174b6bd2c9a33103f849857f6cd199f",
+      "linux_x64_sha256": "9829cbdc5cdcc72fb5fc59fe05fbc930a0661c029c0233c5944f26e796bb634a",
       "default_port": 8082,
       "supports_proxy": true
     }
