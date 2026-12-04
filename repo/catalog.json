@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:02:34Z",
+  "updated_at": "2026-12-04T02:05:41Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -28,20 +28,6 @@
       "supports_proxy": false
     },
     {
-      "id": "0itocore-gates-secrets",
-      "name": "Secrets Gate (Cofre KDBX v4)",
-      "kind": "plugin",
-      "pillar": "core",
-      "version": "0.3.4",
-      "description": "Cofre soberano KDBX v4 em Rust Nativo com isolamento estrito por instância",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets.exe",
-      "windows_x64_sha256": "8f300373b53c0fd277e7a2d169a351cd674f9720edad7c8523a8a4f406a73fc9",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
-      "linux_x64_sha256": "ab58502ffff105cf11a1f3c267731978ed1dbe1ee345390d7343665b8d683501",
-      "default_port": 8006,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-supervisor",
       "name": "0itocore-supervisor (Orquestrador)",
       "kind": "supervisor",
@@ -66,6 +52,20 @@
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway",
       "linux_x64_sha256": "d74d7ce4de4c563b47609bc2e277543cf04d719a47be7062683ba8fe8ad14c0b",
       "default_port": 8082,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-gates-secrets",
+      "name": "Secrets Gate (Cofre KDBX v4)",
+      "kind": "plugin",
+      "pillar": "core",
+      "version": "0.3.5",
+      "description": "Cofre soberano KDBX v4 em Rust Nativo com isolamento estrito por instância",
+      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets.exe",
+      "windows_x64_sha256": "6ae63c778caf180f1214300857fa474607b7de92f5085e9f3f9e8325658e952e",
+      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
+      "linux_x64_sha256": "1aaf84b467b7d3a37e993e4ba1dca04211bb1022b469de8e29ad396212e02a56",
+      "default_port": 8006,
       "supports_proxy": true
     }
   ]
