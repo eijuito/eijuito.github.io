@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:35:59Z",
+  "updated_at": "2026-12-04T13:40:19Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -73,12 +73,12 @@
       "name": "Scheduler Universal (Cron, Ocorrências & Dependências)",
       "pillar": "core",
       "kind": "plugin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Agendador multi-serviço em Rust (SQLite WAL) com séries/ocorrências editáveis, compartilhamento e motor de dependências (WAITING_DEPS) plugado ao 0itonexus",
       "windows_x64_url": "https://eijuito.github.io/repo/0itocore-scheduler/0itocore-scheduler.exe",
-      "windows_x64_sha256": "7075fc5d5b962e7b25f4ccada3d8c011502790385ad920211281f62cdd9b0a68",
+      "windows_x64_sha256": "511c7c123094e919f29e45b147a32dbd7a2cfea58a7931fa5d1408edb58d7986",
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-scheduler/0itocore-scheduler",
-      "linux_x64_sha256": "82e513096db30e0cbae182247fdccbaa260b686112fffaa9ac5aec3977142488"
+      "linux_x64_sha256": "771d0f1464a8e4053c4bd5ec7e0476136ee6171ff3329131b9640c16dc75c309"
     }
   ]
 }
