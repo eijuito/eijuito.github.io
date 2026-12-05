@@ -1,11 +1,11 @@
 {
-  "version": "0.10.28",
-  "published_at": "2026-12-04T01:26:20Z",
+  "version": "0.10.29",
+  "published_at": "2026-12-05T03:21:20Z",
   "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
-  "windows_x64_sha256": "3b0426f026c0d7cb3f80c9a1c19900e9884ec7d4236c6bcf6e1ee2b4d2c10cc1",
+  "windows_x64_sha256": "4040a1f473ddac0827834f2e5d33ef20d3f318bbcaeb8100c5098374251a69e5",
   "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
-  "linux_x64_sha256": "bf495a6fddb8f8e1580722de60502bc3e384924956e8fc9bdf3b3e7d0bf31a2c",
+  "linux_x64_sha256": "b88ac56c287b4c88af27290e9d23bd2275dee6532517eca1d3eaa7f2f696c959",
   "linux_arm64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor-arm64",
-  "linux_arm64_sha256": "52974df0dbcc1f6a6b97405ce0f9e2ea307a09ef2d3341b9561f108497e4a722",
-  "release_notes": "Publicacao automatizada 0itocore-supervisor v0.10.28"
+  "linux_arm64_sha256": "ec2b6c5ea65bf86687084b70b154b9f414cfeb4ecd91fa12c2aa645eadab8fa3",
+  "release_notes": "Publicacao automatizada 0itocore-supervisor v0.10.29"
 }
