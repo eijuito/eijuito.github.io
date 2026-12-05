@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:53:15Z",
+  "updated_at": "2026-12-05T02:37:11Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -91,6 +91,18 @@
       "windows_x64_sha256": "b8d4bc6bbaf375c3171e249dfb94284568345cbb152c8ef7ca5ac7ca542e6106",
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-telegram/0itocore-gates-telegram",
       "linux_x64_sha256": "9f834ea1412c5e165184224cc87c77cc37629b8f4b21d10c188acd54302e8634"
+    },
+    {
+      "id": "0itocore-releasehub",
+      "name": "ReleaseHub (Update Control Plane Permanente)",
+      "pillar": "core",
+      "kind": "plugin",
+      "version": "0.1.0",
+      "description": "Control Plane permanente de atualizações (POST /v1/check, Ed25519, licenças, frota, GC e perfil IoT ESP8266/Arduino)",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-releasehub-v0.1.0/0itocore-releasehub.exe",
+      "windows_x64_sha256": "0992f5c9d76ab7411484723c7e343b51a1a5e8f89fdd288818b93c0c9c6f37c7",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-releasehub-v0.1.0/0itocore-releasehub",
+      "linux_x64_sha256": "bd31190e50a2f700ef4afdfb73df848f46c19778ec9e0d8071adef9d3ae83995"
     }
   ]
 }
