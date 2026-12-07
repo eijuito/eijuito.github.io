@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:49:34Z",
+  "updated_at": "2026-12-07T03:50:27Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -54,18 +54,6 @@
       "linux_x64_sha256": "771d0f1464a8e4053c4bd5ec7e0476136ee6171ff3329131b9640c16dc75c309"
     },
     {
-      "id": "0itocore-gates-telegram",
-      "name": "Telegram Gate (Bidirecional Declarativo)",
-      "pillar": "core",
-      "kind": "plugin",
-      "version": "0.1.0",
-      "description": "Gate bidirecional em Rust (SQLite WAL) para Telegram com canais lógicos, alarmes, botões interativos, prompt_reply, allowlist e roteamento sem alterar código",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-telegram/0itocore-gates-telegram.exe",
-      "windows_x64_sha256": "b8d4bc6bbaf375c3171e249dfb94284568345cbb152c8ef7ca5ac7ca542e6106",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-telegram/0itocore-gates-telegram",
-      "linux_x64_sha256": "9f834ea1412c5e165184224cc87c77cc37629b8f4b21d10c188acd54302e8634"
-    },
-    {
       "id": "0itocore-supervisor",
       "name": "0itocore-supervisor (Orquestrador)",
       "kind": "supervisor",
@@ -108,6 +96,18 @@
       "linux_x64_sha256": "34d2b6ad6b295ef0983990bd92ac8fd9f49663ae671c126e99b36b11ce030f80",
       "default_port": 8082,
       "supports_proxy": true
+    },
+    {
+      "id": "0itocore-gates-telegram",
+      "name": "Telegram Gate (Bidirecional Declarativo)",
+      "pillar": "core",
+      "kind": "plugin",
+      "version": "0.1.0",
+      "description": "Gate bidirecional em Rust (SQLite WAL) para Telegram com canais lógicos, alarmes, botões interativos, prompt_reply, allowlist e roteamento sem alterar código",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-telegram-v0.1.0/0itocore-gates-telegram.exe",
+      "windows_x64_sha256": "cd8cc058832c33c46a8db679e31bc42f5f771aff519ba7bdcb18f8aeb5359015",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-telegram-v0.1.0/0itocore-gates-telegram",
+      "linux_x64_sha256": "e8fdcf399f00cc7a4f463497a22a2957815a71a19e25835a20e33589859320d8"
     }
   ]
 }
