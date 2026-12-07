@@ -1,0 +1,73 @@
+name: Sync Catalog to ReleaseHub (upd.eiju.org)
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "repo/catalog.json"
+  workflow_dispatch:
+
+concurrency:
+  group: "sync-releasehub"
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sincronizar catalog.json com https://upd.eiju.org
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Public Vault
+        uses: actions/checkout@v4
+
+      - name: Publicar entradas do catalog.json no ReleaseHub
+        env:
+          RELEASEHUB_PUBLISH_TOKEN: ${{ secrets.RELEASEHUB_PUBLISH_TOKEN }}
+        run: |
+          if [ -z "$RELEASEHUB_PUBLISH_TOKEN" ]; then
+            echo "::warning::Secret RELEASEHUB_PUBLISH_TOKEN nao configurado em eijuito/eijuito.github.io. Configure em Settings -> Secrets and variables -> Actions."
+            exit 0
+          fi
+
+          COUNT=0
+          jq -c '.plugins[]' repo/catalog.json | while IFS= read -r plugin; do
+            APP_ID=$(echo "$plugin" | jq -r '.id')
+            VER=$(echo "$plugin" | jq -r '.version')
+
+            PAYLOAD=$(echo "$plugin" | jq '{
+              app_id: .id,
+              name: (.name // .id),
+              pillar: (.pillar // "core"),
+              kind: (.kind // "plugin"),
+              version: .version,
+              channel: "stable",
+              description: (.description // ""),
+              artifacts: (
+                [
+                  (if (.linux_x64_url // "") != "" and (.linux_x64_sha256 // "") != "" then
+                    { os: "linux", arch: "x86_64", filename: (.linux_x64_url | split("/") | last), external_url: .linux_x64_url, sha256: .linux_x64_sha256, size_bytes: 0 }
+                  else empty end),
+                  (if (.linux_arm64_url // "") != "" and (.linux_arm64_sha256 // "") != "" then
+                    { os: "linux", arch: "arm64", filename: (.linux_arm64_url | split("/") | last), external_url: .linux_arm64_url, sha256: .linux_arm64_sha256, size_bytes: 0 }
+                  else empty end),
+                  (if (.windows_x64_url // "") != "" and (.windows_x64_sha256 // "") != "" then
+                    { os: "windows", arch: "x86_64", filename: (.windows_x64_url | split("/") | last), external_url: .windows_x64_url, sha256: .windows_x64_sha256, size_bytes: 0 }
+                  else empty end)
+                ]
+              )
+            }')
+
+            ART_LEN=$(echo "$PAYLOAD" | jq '.artifacts | length')
+            if [ "$ART_LEN" -eq 0 ]; then
+              echo "Pulando $APP_ID v$VER (sem artefatos com URL+SHA256)"
+              continue
+            fi
+
+            echo "Sincronizando $APP_ID v$VER ($ART_LEN artefatos)..."
+            curl -fsS -X POST "https://upd.eiju.org/api/v1/releases/publish" \
+              -H "Authorization: Bearer ${RELEASEHUB_PUBLISH_TOKEN}" \
+              -H "Content-Type: application/json" \
+              -d "$PAYLOAD"
+            echo ""
+            COUNT=$((COUNT + 1))
+          done
+          echo "Sincronizacao concluida com sucesso!"
