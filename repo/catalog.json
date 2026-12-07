@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:07:35Z",
+  "updated_at": "2026-12-07T05:08:40Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -66,22 +66,6 @@
       "linux_x64_sha256": "2441772a0aa3479a8ad2ed23ab6e0a95b26a5ccd9f000b382c5a6c3f28d90992"
     },
     {
-      "id": "0itocore-supervisor",
-      "name": "0itocore-supervisor (Orquestrador)",
-      "kind": "supervisor",
-      "pillar": "core",
-      "version": "0.10.40",
-      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
-      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.40/0itocore-supervisor.exe",
-      "windows_x64_sha256": "39b1ffd4d47d16ae114661b5b7c947cab5bdabfc62904ef16e25d00215c204be",
-      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.40/0itocore-supervisor",
-      "linux_x64_sha256": "290f702afe4b38b7edf04de87d08cebd24b1fe73212b310895562d34ae0f43b2",
-      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.40/0itocore-supervisor-arm64",
-      "linux_arm64_sha256": "945a72396f05f489a4273534ed7349c06b40d3c004e18379ab030b3adf4ac191",
-      "default_port": 8000,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-releasehub",
       "name": "ReleaseHub (Update Control Plane Permanente)",
       "pillar": "core",
@@ -111,6 +95,22 @@
       "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-secrets-v0.3.5/0itocore-gates-secrets-arm64",
       "linux_arm64_sha256": "a3ef12ee89a3bfa96e429a6be77d53cde1c99b9ed0f55bcfd34bb4e5c57b852e",
       "default_port": 8006,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-supervisor",
+      "name": "0itocore-supervisor (Orquestrador)",
+      "kind": "supervisor",
+      "pillar": "core",
+      "version": "0.10.40",
+      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.40/0itocore-supervisor.exe",
+      "windows_x64_sha256": "9fa93b47763ac4edd7c14a5198364a711c8973cc3b63b0c90d5fb8ece9758afa",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.40/0itocore-supervisor",
+      "linux_x64_sha256": "290f702afe4b38b7edf04de87d08cebd24b1fe73212b310895562d34ae0f43b2",
+      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.40/0itocore-supervisor-arm64",
+      "linux_arm64_sha256": "945a72396f05f489a4273534ed7349c06b40d3c004e18379ab030b3adf4ac191",
+      "default_port": 8000,
       "supports_proxy": true
     }
   ]
