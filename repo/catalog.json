@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:51:22Z",
+  "updated_at": "2026-12-07T03:52:52Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -39,20 +39,6 @@
       "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-secrets/0itocore-gates-secrets",
       "linux_x64_sha256": "1aaf84b467b7d3a37e993e4ba1dca04211bb1022b469de8e29ad396212e02a56",
       "default_port": 8006,
-      "supports_proxy": true
-    },
-    {
-      "id": "0itocore-supervisor",
-      "name": "0itocore-supervisor (Orquestrador)",
-      "kind": "supervisor",
-      "pillar": "core",
-      "version": "0.10.38",
-      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor.exe",
-      "windows_x64_sha256": "0dfb023ebd2ea4fc3c8c58a5760782dbf97f88d274108884d32652b1c799a33b",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-supervisor/0itocore-supervisor",
-      "linux_x64_sha256": "e58f2910a8f02937b4ea3723c31b60f8e5a29b5ab4b289d771d2f252042e72a6",
-      "default_port": 8000,
       "supports_proxy": true
     },
     {
@@ -108,6 +94,22 @@
       "windows_x64_sha256": "5f23c9d54546d6f556e7fbf702b9988059266a49437158c5b34bc2663465cd12",
       "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-scheduler-v0.1.1/0itocore-scheduler",
       "linux_x64_sha256": "2441772a0aa3479a8ad2ed23ab6e0a95b26a5ccd9f000b382c5a6c3f28d90992"
+    },
+    {
+      "id": "0itocore-supervisor",
+      "name": "0itocore-supervisor (Orquestrador)",
+      "kind": "supervisor",
+      "pillar": "core",
+      "version": "0.10.38",
+      "description": "Orquestrador soberano de processos, reverse proxy e ciclo de vida do ecossistema 0ito",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.38/0itocore-supervisor.exe",
+      "windows_x64_sha256": "a34598bc2c6818b3ebdf113252d42729e3bcc0cc4fc8f5bd6a98ac8513380265",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.38/0itocore-supervisor",
+      "linux_x64_sha256": "82fb0cf8a151d47c2a262b84c287406c921a3eb5ee3de1f3274cc61cd443a00f",
+      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.38/0itocore-supervisor-arm64",
+      "linux_arm64_sha256": "615bb762177b2b11f9a9a4dce79e70d3e4c8e7b88eb110bb5140f8d4a4bd5add",
+      "default_port": 8000,
+      "supports_proxy": true
     }
   ]
 }
