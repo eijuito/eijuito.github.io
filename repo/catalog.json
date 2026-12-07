@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:38:07Z",
+  "updated_at": "2026-12-07T03:49:34Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -26,19 +26,6 @@
       "linux_x64_sha256": "79bbfe265c7562f79cfd68ebb7ad49542f2647701c35a2e3266f874a8efa166b",
       "default_port": 9000,
       "supports_proxy": false
-    },
-    {
-      "id": "0itocore-gates-googlegateway",
-      "name": "Google Gateway (Workspace OAuth2)",
-      "pillar": "core",
-      "version": "0.3.4",
-      "description": "Gateway determinístico (Go) para Google Sheets, Calendar, Gmail e YouTube via OAuth2 + Nexus SSE",
-      "windows_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway.exe",
-      "windows_x64_sha256": "33181707600c6d6ccd53f6f763bdf3bf306fcdeb76778e13d0b08d6990d92168",
-      "linux_x64_url": "https://eijuito.github.io/repo/0itocore-gates-googlegateway/0itocore-gates-googlegateway",
-      "linux_x64_sha256": "d74d7ce4de4c563b47609bc2e277543cf04d719a47be7062683ba8fe8ad14c0b",
-      "default_port": 8082,
-      "supports_proxy": true
     },
     {
       "id": "0itocore-gates-secrets",
@@ -106,6 +93,20 @@
       "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-releasehub-v0.2.0/0itocore-releasehub-arm64",
       "linux_arm64_sha256": "9881e3b2113dd46fd7591aa4da123a192cb9e18eb08a5b608f219817bb6491bc",
       "default_port": 9007,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-gates-googlegateway",
+      "name": "Google Gateway (Workspace OAuth2)",
+      "pillar": "core",
+      "kind": "plugin",
+      "version": "0.3.4",
+      "description": "Gateway determinístico (Go) para Google Sheets, Calendar, Gmail e YouTube via OAuth2 + Nexus SSE",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-googlegateway-v0.3.4/0itocore-gates-googlegateway.exe",
+      "windows_x64_sha256": "efbbcb4b9a9667cdcfee90d5d47e7a334de884823e006304c3ebbfbb916721c2",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-googlegateway-v0.3.4/0itocore-gates-googlegateway",
+      "linux_x64_sha256": "34d2b6ad6b295ef0983990bd92ac8fd9f49663ae671c126e99b36b11ce030f80",
+      "default_port": 8082,
       "supports_proxy": true
     }
   ]
