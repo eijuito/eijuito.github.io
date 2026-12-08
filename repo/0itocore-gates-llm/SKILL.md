@@ -1,9 +1,9 @@
 ---
 name: 0itocore-gates-llm
 service: 0itocore-gates-llm
-version: 0.1.0
+version: 0.2.0
 kind: plugin
-description: Gateway de IA CLI-first (Gemini CLI em subprocesso controlado + Ollama local para privacidade LOCAL_ONLY) com sessões persistentes, modo workspace seguro, fallback de cota 429, semáforo de concorrência e streaming SSE.
+description: Gateway de IA CLI-first (Antigravity CLI `agy` + Gemini CLI + Ollama local para privacidade LOCAL_ONLY) com sessões persistentes, modo workspace seguro, fallback de cota 429, semáforo de concorrência e streaming SSE.
 capabilities:
   - llm.generate
   - llm.generate.stream

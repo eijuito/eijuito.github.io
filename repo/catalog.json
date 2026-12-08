@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:50:16Z",
+  "updated_at": "2026-12-08T02:09:52Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -114,22 +114,6 @@
       "supports_proxy": true
     },
     {
-      "id": "0itocore-gates-llm",
-      "name": "LLM Gate (Gemini CLI + Ollama Local)",
-      "pillar": "core",
-      "kind": "plugin",
-      "version": "0.1.0",
-      "description": "Gateway de IA CLI-first em Rust (Gemini CLI em subprocesso + Ollama local LOCAL_ONLY fail-closed, streaming SSE, fallback 429 e modo workspace seguro)",
-      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-llm-v0.1.0/0itocore-gates-llm.exe",
-      "windows_x64_sha256": "c35adeab7d863955f64fce71bcb1785e5cd06964202666d130970084c9531c9c",
-      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-llm-v0.1.0/0itocore-gates-llm",
-      "linux_x64_sha256": "2a17768304f8040c48e9a82ef4822cbaca3dd9d03bc9b7da8a350837e1e809ea",
-      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-llm-v0.1.0/0itocore-gates-llm-arm64",
-      "linux_arm64_sha256": "945c96586160ea1647ffc0f94f7984891d42be88eda85468457d16bd3c45dcee",
-      "default_port": 9008,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-devstudio",
       "name": "DevStudio (PWA Mobile-First)",
       "pillar": "core",
@@ -143,6 +127,22 @@
       "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.0/0itocore-devstudio-arm64",
       "linux_arm64_sha256": "a2c0395279b16959412c6a99e23e60f89c34d482b3fd7fa8ede75afd07f2d6b7",
       "default_port": 9009,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-gates-llm",
+      "name": "LLM Gate (Gemini CLI + Ollama Local)",
+      "pillar": "core",
+      "kind": "plugin",
+      "version": "0.2.0",
+      "description": "Gateway de IA CLI-first em Rust (Gemini CLI em subprocesso + Ollama local LOCAL_ONLY fail-closed, streaming SSE, fallback 429 e modo workspace seguro)",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-llm-v0.2.0/0itocore-gates-llm.exe",
+      "windows_x64_sha256": "34bb5324b0e533587f2c39c1b04401971e859eed6286699515fda152ce053024",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-llm-v0.2.0/0itocore-gates-llm",
+      "linux_x64_sha256": "fb401562ae0ffce9685165ff693865f0c67886e83d7b515118f0bbc778845697",
+      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-gates-llm-v0.2.0/0itocore-gates-llm-arm64",
+      "linux_arm64_sha256": "18e8c1f6aeeef9f5d830a2c159ab41331cb07de62c703812ee460e364140804a",
+      "default_port": 9008,
       "supports_proxy": true
     }
   ]
