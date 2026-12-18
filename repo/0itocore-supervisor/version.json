@@ -1,11 +1,11 @@
 {
-  "version": "0.10.43",
-  "published_at": "2026-12-18T01:29:16Z",
-  "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.43/0itocore-supervisor.exe",
-  "windows_x64_sha256": "00e5a56e6999c06e7ff55b0a1050dbf9d9bb262fbb0d88ca90c01d1aa1d96389",
-  "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.43/0itocore-supervisor",
-  "linux_x64_sha256": "43e954123bc63cb17998eb5f4a8b969b24f8e7c9a8079426aba7a865520be29c",
-  "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.43/0itocore-supervisor-arm64",
-  "linux_arm64_sha256": "05f461f777fb9b53e74dd09cbc77e7b313403cd5d21fa69e45c151be479ed53d",
-  "release_notes": "Publicacao automatizada 0itocore-supervisor v0.10.43"
+  "version": "0.10.44",
+  "published_at": "2026-12-18T01:53:56Z",
+  "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.44/0itocore-supervisor.exe",
+  "windows_x64_sha256": "10b87e2eae31e6b8f7f81123a8c779acd66c2a1b96537d7b46f6ef9ff0a16b5b",
+  "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.44/0itocore-supervisor",
+  "linux_x64_sha256": "3c7cdb1930759a94a90a9c59426f6bb3a59ad74b7b2cbf8d6c3d2ea9bf7c05df",
+  "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.44/0itocore-supervisor-arm64",
+  "linux_arm64_sha256": "a69d2391177b68784dd8a72ef449d41bce1b69eb98523e37b0d801444c9f3310",
+  "release_notes": "Publicacao automatizada 0itocore-supervisor v0.10.44"
 }
