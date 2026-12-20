@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:06:15Z",
+  "updated_at": "2026-12-20T17:29:08Z",
   "plugins": [
     {
       "id": "0itoiot-kwiek-autogate",
@@ -102,22 +102,6 @@
       "supports_proxy": true
     },
     {
-      "id": "0itocore-devstudio",
-      "name": "DevStudio (PWA Mobile-First)",
-      "pillar": "core",
-      "kind": "plugin",
-      "version": "0.1.3",
-      "description": "PWA Mobile-First em Rust rodando sobre 0itocore-gates-llm para desenvolver, revisar diffs coloridos, testar (SSE) e dar commit/push direto do celular",
-      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.3/0itocore-devstudio.exe",
-      "windows_x64_sha256": "103c47bdedf3fef92d2ade5d7e81f1d1c60e1fa575802db90a8480ec12693cb2",
-      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.3/0itocore-devstudio",
-      "linux_x64_sha256": "5bebbf336f0acaafc0c2735df0a1462ac03d423d5971434bd3a16ca43faa08ee",
-      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.3/0itocore-devstudio-arm64",
-      "linux_arm64_sha256": "430c26db60b6ed650722ed0725b6260c2c86fcfea3753bcb8a0ba31cb665c888",
-      "default_port": 9009,
-      "supports_proxy": true
-    },
-    {
       "id": "0itocore-gates-telegram",
       "name": "Telegram Gate (Bidirecional Declarativo)",
       "pillar": "core",
@@ -159,6 +143,22 @@
       "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-supervisor-v0.10.46/0itocore-supervisor-arm64",
       "linux_arm64_sha256": "54cc0815f31468f0f5ae6f5efd1e9f6b3030e6a5a403b27fcd28ea64358c746a",
       "default_port": 8000,
+      "supports_proxy": true
+    },
+    {
+      "id": "0itocore-devstudio",
+      "name": "DevStudio (PWA Mobile-First)",
+      "pillar": "core",
+      "kind": "plugin",
+      "version": "0.1.3",
+      "description": "PWA Mobile-First em Rust rodando sobre 0itocore-gates-llm para desenvolver, revisar diffs coloridos, testar (SSE) e dar commit/push direto do celular",
+      "windows_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.3/0itocore-devstudio.exe",
+      "windows_x64_sha256": "517900fe561f1c91ec961f2d908481678fa1008d0dc875c13188c541ae1c1365",
+      "linux_x64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.3/0itocore-devstudio",
+      "linux_x64_sha256": "89e788cfcd08edde55f6a2e5b0f33746f2dc512308469eb1d3f1798d8b92a13f",
+      "linux_arm64_url": "https://github.com/eijuito/eijuito.github.io/releases/download/0itocore-devstudio-v0.1.3/0itocore-devstudio-arm64",
+      "linux_arm64_sha256": "346e0bd0f4804f43688e9e7d4be3713883bf9879699c07f912fc3ba5d43a803b",
+      "default_port": 9009,
       "supports_proxy": true
     }
   ]
