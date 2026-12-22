@@ -1,7 +1,7 @@
 ---
 name: 0itocore-devstudio
 service: 0itocore-devstudio
-version: 0.1.0
+version: 0.1.4
 kind: plugin
 description: PWA Mobile-First de engenharia rodando sobre 0itocore-gates-llm para descobrir projetos Git, conversar com agente em modo Plan/Auto-Edit (SSE), revisar diffs coloridos, rodar testes (cargo/go test) e realizar commit/push com aprovação explícita (HITL).
 capabilities:
